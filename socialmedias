@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links do Lougas</title>
+
+    <style>
+        body {
+            background-color: #0d0d0d;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: sans-serif;
+        }
+
+        h1 {
+            color: white;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        h2 {
+            color: white;
+            margin-top: 35px;
+            margin-bottom: 25px;
+            text-align: center;
+            font-size: 2em; /* Mesmo tamanho do h1 */
+        }
+
+        .links-container {
+            width: 100%;
+            max-width: 300px;
+        }
+
+        .link-card {
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+            text-align: center;
+            border-radius: 30px;
+            margin-bottom: 12px;
+            font-weight: bold;
+            transition: transform 0.2s, opacity 0.2s, box-shadow 0.2s;
+            display: block;
+        }
+
+        .link-card:hover {
+            transform: scale(1.05);
+            opacity: 0.95;
+        }
+
+        /* Redes sociais */
+        .tiktok {
+            background-color: #000000;
+            border-left: 5px solid #ff0050;
+        }
+
+        .instagram {
+            background: linear-gradient(
+                45deg,
+                #f09433 0%,
+                #e6683c 25%,
+                #dc2743 50%,
+                #cc2366 75%,
+                #bc1888 100%
+            );
+        }
+
+        .youtube {
+            background-color: #FF0000;
+        }
+
+        .vsco {
+            background-color: #000000;
+            border: 1px solid #555;
+        }
+
+        /* Botão do jogo */
+        .game {
+            background-color: #111;
+            border: 2px solid #00ff88;
+            box-shadow:
+                0 0 5px #00ff88,
+                0 0 10px #00ff88,
+                0 0 20px #00ff88;
+        }
+
+        .game:hover {
+            box-shadow:
+                0 0 10px #00ff88,
+                0 0 20px #00ff88,
+                0 0 35px #00ff88;
+        }
+
+        /* Ajuste para celular */
+        @media (max-width: 600px) {
+            .links-container {
+                width: 85%;
+                max-width: none;
+            }
+
+            h1, h2 {
+                font-size: 1.8rem;
+            }
+
+            .link-card {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Lougas</h1>
+
+    <div class="links-container">
+
+        <a href="https://www.tiktok.com/@lhugueny.1.fan?is_from_webapp=1&sender_device=pc"
+           class="link-card tiktok"
+           target="_blank">
+           TikTok
+        </a>
+
+        <a href="https://www.instagram.com/guilhermelougas?igsh=NGticTJ0ZDJ1Y3V4"
+           class="link-card instagram"
+           target="_blank">
+           Instagram
+        </a>
+
+        <a href="https://www.youtube.com/@lougasoheroi"
+           class="link-card youtube"
+           target="_blank">
+           YouTube
+        </a>
+
+        <a href="https://vsco.co/lougasthehero"
+           class="link-card vsco"
+           target="_blank">
+           VSCO
+        </a>
+
+        <!-- Sessão Games -->
+        <h2>Games</h2>
+
+        <a href="https://theultimatesnakegame.vercel.app"
+           class="link-card game"
+           target="_blank">
+           Ultimate Snake Game
+        </a>
+
+    </div>
+
+</body>
+</html>
